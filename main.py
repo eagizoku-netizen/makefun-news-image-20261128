@@ -11,7 +11,8 @@ import struct
 import sys
 import zlib
 
-SRC = "news.png"
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(HERE, "news.png")
 MAX_BYTES = 1048576
 MAX_DIM = 1024
 
